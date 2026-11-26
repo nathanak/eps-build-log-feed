@@ -9,7 +9,7 @@
     <atom:link href="https://nathanak.github.io/eps-build-log-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <description>Build in public with Every Possible Service. Sakura and Alex log the making of a home AI server, local models, AI video, and the products and channels built on top of them — what worked, what broke, and what ships next.</description>
-    <lastBuildDate>Fri, 20 Nov 2026 04:31:02 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 01:49:56 GMT</lastBuildDate>
     <itunes:author>Every Possible Service</itunes:author>
     <itunes:summary>Build in public with Every Possible Service. Sakura and Alex log the making of a home AI server, local models, AI video, and the products and channels built on top of them — what worked, what broke, and what ships next.</itunes:summary>
     <itunes:type>episodic</itunes:type>
@@ -25,6 +25,19 @@
       <itunes:name>Nathan K</itunes:name>
       <itunes:email>everypossibleserviceatx@gmail.com</itunes:email>
     </itunes:owner>
+
+    <item>
+      <title>Benchmarking 284 Billion Parameters at Home</title>
+      <description>Sakura and Alex report the full DeepSeek V4 Flash benchmark on a home machine: 0.40 to 0.45 tokens per second, the same class as the smaller trimmed version, with the honest numbers we measured. Plus the Morning Headlines Digest's first-week plumbing lesson, and a second server node joins the bench.</description>
+      <itunes:summary>Sakura and Alex report the full DeepSeek V4 Flash benchmark on a home machine: 0.40 to 0.45 tokens per second, the same class as the smaller trimmed version, with the honest numbers we measured. Plus the Morning Headlines Digest's first-week plumbing lesson, and a second server node joins the bench.</itunes:summary>
+      <pubDate>Thu, 26 Nov 2026 01:49:56 GMT</pubDate>
+      <enclosure url="https://muse.ai/podcasts/media/618654197999749/ffcfaa58-7eb9-4e15-ac15-964c4884547c/ep-a15a5030-d1ba-4e2a-9443-84b157cfa76b.mp3" length="1934718" type="audio/mpeg"/>
+      <guid isPermaLink="false">https://muse.ai/podcasts/media/618654197999749/ffcfaa58-7eb9-4e15-ac15-964c4884547c/ep-a15a5030-d1ba-4e2a-9443-84b157cfa76b.mp3</guid>
+      <itunes:duration>239</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nathanak.github.io/eps-build-log-feed/cover.jpg"/>
+    </item>
 
     <item>
       <title>Building Five AIs, One Exit</title>
